@@ -13,4 +13,11 @@ The Tracker also works in german. If your systemlanguage is set to german, it wi
 
 I've tested this on an ARK4 PSP3004
 
+add these 2 lines to you PLUGINS.txt
+
+game, ms0:/seplugins/playtime.prx, on
+vsh, ms0:/seplugins/playtime_vsh.prx, on
+
+You should be good to go!
+
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 00 21 07" src="https://github.com/user-attachments/assets/d69709c7-5495-4a6d-b0d8-21e02f36a55a" />
