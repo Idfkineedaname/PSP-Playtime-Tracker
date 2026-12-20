@@ -16,6 +16,7 @@ I've tested this on an ARK4 PSP3004
 add these 2 lines to you PLUGINS.txt
 
 game, ms0:/seplugins/playtime.prx, on
+
 vsh, ms0:/seplugins/playtime_vsh.prx, on
 
 You should be good to go!
